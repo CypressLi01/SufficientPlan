@@ -1,0 +1,117 @@
+{
+  "source": "Table 1, arXiv:2610.08350v1, supplied PDF",
+  "rows": [
+    {
+      "model": "LeWM",
+      "task": "Push-T",
+      "full_sr": 85,
+      "psbc_sr": 88,
+      "budget_pct": 50
+    },
+    {
+      "model": "LeWM",
+      "task": "Cube",
+      "full_sr": 71,
+      "psbc_sr": 74,
+      "budget_pct": 13.3
+    },
+    {
+      "model": "LeWM",
+      "task": "Reacher",
+      "full_sr": 82,
+      "psbc_sr": 82,
+      "budget_pct": 80
+    },
+    {
+      "model": "LeWM",
+      "task": "TwoRoom",
+      "full_sr": 91,
+      "psbc_sr": 91,
+      "budget_pct": 30
+    },
+    {
+      "model": "Fast-LeWM",
+      "task": "Push-T",
+      "full_sr": 95,
+      "psbc_sr": 89,
+      "budget_pct": 26.7
+    },
+    {
+      "model": "Fast-LeWM",
+      "task": "Cube",
+      "full_sr": 68,
+      "psbc_sr": 73,
+      "budget_pct": 13.3
+    },
+    {
+      "model": "Fast-LeWM",
+      "task": "Reacher",
+      "full_sr": 82,
+      "psbc_sr": 81,
+      "budget_pct": 80
+    },
+    {
+      "model": "Fast-LeWM",
+      "task": "TwoRoom",
+      "full_sr": 94,
+      "psbc_sr": 94,
+      "budget_pct": 50
+    },
+    {
+      "model": "PRISM",
+      "task": "Push-T",
+      "full_sr": 88,
+      "psbc_sr": 89,
+      "budget_pct": 26.7
+    },
+    {
+      "model": "PRISM",
+      "task": "Cube",
+      "full_sr": 78,
+      "psbc_sr": 82,
+      "budget_pct": 6.7
+    },
+    {
+      "model": "C-JEPA",
+      "task": "Push-T",
+      "full_sr": 82,
+      "psbc_sr": 79,
+      "budget_pct": 26.7
+    },
+    {
+      "model": "C-JEPA",
+      "task": "Cube",
+      "full_sr": 82,
+      "psbc_sr": 85,
+      "budget_pct": 40
+    },
+    {
+      "model": "INTACT",
+      "task": "Push-T",
+      "full_sr": 95,
+      "psbc_sr": 94,
+      "budget_pct": 26.7
+    },
+    {
+      "model": "INTACT",
+      "task": "Cube",
+      "full_sr": 98,
+      "psbc_sr": 100,
+      "budget_pct": 3.3
+    },
+    {
+      "model": "INTACT",
+      "task": "Reacher",
+      "full_sr": 85,
+      "psbc_sr": 100,
+      "budget_pct": 3.3
+    },
+    {
+      "model": "INTACT",
+      "task": "TwoRoom",
+      "full_sr": 100,
+      "psbc_sr": 100,
+      "budget_pct": 3.3
+    }
+  ]
+}

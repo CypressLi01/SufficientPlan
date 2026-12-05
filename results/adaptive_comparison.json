@@ -1,0 +1,512 @@
+[
+  {
+    "label": "INTACT / Push-T",
+    "method": "full",
+    "n": 500,
+    "sr": 93.0,
+    "sr_ci95": [
+      90.42028101480832,
+      94.92402570549821
+    ],
+    "candidates_per_episode": 9882.0,
+    "planning_seconds_per_episode": 1.4198899846337736,
+    "iterations_mean": 30.0,
+    "iterations_p10": 30.0,
+    "iterations_p90": 30.0,
+    "hardware": "RTX A5000",
+    "psbc_budget": 2400
+  },
+  {
+    "label": "INTACT / Push-T",
+    "method": "psbc",
+    "n": 500,
+    "sr": 93.0,
+    "sr_ci95": [
+      90.42028101480832,
+      94.92402570549821
+    ],
+    "candidates_per_episode": 2683.2,
+    "planning_seconds_per_episode": 0.3844081604438834,
+    "iterations_mean": 8.0,
+    "iterations_p10": 8.0,
+    "iterations_p90": 8.0,
+    "hardware": "RTX A5000",
+    "psbc_budget": 2400
+  },
+  {
+    "label": "INTACT / Push-T",
+    "method": "adaptive_low",
+    "n": 500,
+    "sr": 90.0,
+    "sr_ci95": [
+      87.05780903680599,
+      92.33224372626984
+    ],
+    "candidates_per_episode": 1366.2,
+    "planning_seconds_per_episode": 0.19997999197407626,
+    "iterations_mean": 3.8989726027397262,
+    "iterations_p10": 3.0,
+    "iterations_p90": 7.0,
+    "hardware": "RTX A5000",
+    "psbc_budget": 2400
+  },
+  {
+    "label": "INTACT / Push-T",
+    "method": "adaptive_medium",
+    "n": 500,
+    "sr": 91.6,
+    "sr_ci95": [
+      88.8400685539819,
+      93.72558631961697
+    ],
+    "candidates_per_episode": 3735.0,
+    "planning_seconds_per_episode": 0.5356645181041677,
+    "iterations_mean": 11.236462093862816,
+    "iterations_p10": 3.0,
+    "iterations_p90": 22.0,
+    "hardware": "RTX A5000",
+    "psbc_budget": 2400
+  },
+  {
+    "label": "INTACT / Push-T",
+    "method": "adaptive_high",
+    "n": 500,
+    "sr": 93.0,
+    "sr_ci95": [
+      90.42028101480832,
+      94.92402570549821
+    ],
+    "candidates_per_episode": 8711.4,
+    "planning_seconds_per_episode": 1.2456074148719198,
+    "iterations_mean": 26.689338235294116,
+    "iterations_p10": 16.0,
+    "iterations_p90": 30.0,
+    "hardware": "RTX A5000",
+    "psbc_budget": 2400
+  },
+  {
+    "label": "INTACT / Cube",
+    "method": "full",
+    "n": 500,
+    "sr": 95.0,
+    "sr_ci95": [
+      92.72318388284523,
+      96.59062547561506
+    ],
+    "candidates_per_episode": 9450.0,
+    "planning_seconds_per_episode": 1.1739938924559392,
+    "iterations_mean": 30.0,
+    "iterations_p10": 30.0,
+    "iterations_p90": 30.0,
+    "hardware": "RTX A5000",
+    "psbc_budget": 300
+  },
+  {
+    "label": "INTACT / Cube",
+    "method": "psbc",
+    "n": 500,
+    "sr": 99.8,
+    "sr_ci95": [
+      98.87592932948533,
+      99.96468636054408
+    ],
+    "candidates_per_episode": 301.8,
+    "planning_seconds_per_episode": 0.04129649400850758,
+    "iterations_mean": 1.0,
+    "iterations_p10": 1.0,
+    "iterations_p90": 1.0,
+    "hardware": "RTX A5000",
+    "psbc_budget": 300
+  },
+  {
+    "label": "INTACT / Cube",
+    "method": "adaptive_low",
+    "n": 500,
+    "sr": 99.8,
+    "sr_ci95": [
+      98.87592932948533,
+      99.96468636054408
+    ],
+    "candidates_per_episode": 925.8,
+    "planning_seconds_per_episode": 0.12292041380004957,
+    "iterations_mean": 3.0798403193612773,
+    "iterations_p10": 3.0,
+    "iterations_p90": 3.0,
+    "hardware": "RTX A5000",
+    "psbc_budget": 300
+  },
+  {
+    "label": "INTACT / Cube",
+    "method": "adaptive_medium",
+    "n": 500,
+    "sr": 99.4,
+    "sr_ci95": [
+      98.25097478959466,
+      99.79574037280398
+    ],
+    "candidates_per_episode": 1890.6,
+    "planning_seconds_per_episode": 0.24474787112977356,
+    "iterations_mean": 6.26441351888668,
+    "iterations_p10": 3.0,
+    "iterations_p90": 11.0,
+    "hardware": "RTX A5000",
+    "psbc_budget": 300
+  },
+  {
+    "label": "INTACT / Cube",
+    "method": "adaptive_high",
+    "n": 500,
+    "sr": 96.6,
+    "sr_ci95": [
+      94.62286344983654,
+      97.86654801914678
+    ],
+    "candidates_per_episode": 8059.2,
+    "planning_seconds_per_episode": 1.0385258243915159,
+    "iterations_mean": 25.98065764023211,
+    "iterations_p10": 10.0,
+    "iterations_p90": 30.0,
+    "hardware": "RTX A5000",
+    "psbc_budget": 300
+  },
+  {
+    "label": "INTACT / Reacher",
+    "method": "full",
+    "n": 500,
+    "sr": 87.8,
+    "sr_ci95": [
+      84.63952769261603,
+      90.38407216849063
+    ],
+    "candidates_per_episode": 13338.0,
+    "planning_seconds_per_episode": 1.6743165684738197,
+    "iterations_mean": 30.0,
+    "iterations_p10": 30.0,
+    "iterations_p90": 30.0,
+    "hardware": "TITAN RTX",
+    "psbc_budget": 300
+  },
+  {
+    "label": "INTACT / Reacher",
+    "method": "psbc",
+    "n": 500,
+    "sr": 87.6,
+    "sr_ci95": [
+      84.42125871122163,
+      90.20539088606967
+    ],
+    "candidates_per_episode": 447.0,
+    "planning_seconds_per_episode": 0.06000283557130024,
+    "iterations_mean": 1.0,
+    "iterations_p10": 1.0,
+    "iterations_p90": 1.0,
+    "hardware": "TITAN RTX",
+    "psbc_budget": 300
+  },
+  {
+    "label": "INTACT / Reacher",
+    "method": "adaptive_low",
+    "n": 500,
+    "sr": 84.2,
+    "sr_ci95": [
+      80.74376489887337,
+      87.13473021355645
+    ],
+    "candidates_per_episode": 1573.8,
+    "planning_seconds_per_episode": 0.19839090714021587,
+    "iterations_mean": 3.442257217847769,
+    "iterations_p10": 3.0,
+    "iterations_p90": 5.0,
+    "hardware": "TITAN RTX",
+    "psbc_budget": 300
+  },
+  {
+    "label": "INTACT / Reacher",
+    "method": "adaptive_medium",
+    "n": 500,
+    "sr": 84.8,
+    "sr_ci95": [
+      81.38858517125614,
+      87.68076073261983
+    ],
+    "candidates_per_episode": 2683.2,
+    "planning_seconds_per_episode": 0.34153768616798336,
+    "iterations_mean": 6.092643051771117,
+    "iterations_p10": 3.0,
+    "iterations_p90": 11.0,
+    "hardware": "TITAN RTX",
+    "psbc_budget": 300
+  },
+  {
+    "label": "INTACT / Reacher",
+    "method": "adaptive_high",
+    "n": 500,
+    "sr": 85.6,
+    "sr_ci95": [
+      82.25095437017245,
+      88.40619258896501
+    ],
+    "candidates_per_episode": 9819.6,
+    "planning_seconds_per_episode": 1.2544986004959793,
+    "iterations_mean": 21.850467289719628,
+    "iterations_p10": 5.0,
+    "iterations_p90": 30.0,
+    "hardware": "TITAN RTX",
+    "psbc_budget": 300
+  },
+  {
+    "label": "INTACT / TwoRoom",
+    "method": "full",
+    "n": 500,
+    "sr": 99.6,
+    "sr_ci95": [
+      98.5534284784823,
+      99.89023694773172
+    ],
+    "candidates_per_episode": 9216.0,
+    "planning_seconds_per_episode": 1.1442233547398355,
+    "iterations_mean": 30.0,
+    "iterations_p10": 30.0,
+    "iterations_p90": 30.0,
+    "hardware": "TITAN RTX",
+    "psbc_budget": 300
+  },
+  {
+    "label": "INTACT / TwoRoom",
+    "method": "psbc",
+    "n": 500,
+    "sr": 99.6,
+    "sr_ci95": [
+      98.5534284784823,
+      99.89023694773172
+    ],
+    "candidates_per_episode": 306.6,
+    "planning_seconds_per_episode": 0.04120116510218941,
+    "iterations_mean": 1.0,
+    "iterations_p10": 1.0,
+    "iterations_p90": 1.0,
+    "hardware": "TITAN RTX",
+    "psbc_budget": 300
+  },
+  {
+    "label": "INTACT / TwoRoom",
+    "method": "adaptive_low",
+    "n": 500,
+    "sr": 99.6,
+    "sr_ci95": [
+      98.5534284784823,
+      99.89023694773172
+    ],
+    "candidates_per_episode": 965.4,
+    "planning_seconds_per_episode": 0.12227794519788586,
+    "iterations_mean": 3.1673228346456694,
+    "iterations_p10": 3.0,
+    "iterations_p90": 3.0,
+    "hardware": "TITAN RTX",
+    "psbc_budget": 300
+  },
+  {
+    "label": "INTACT / TwoRoom",
+    "method": "adaptive_medium",
+    "n": 500,
+    "sr": 99.6,
+    "sr_ci95": [
+      98.5534284784823,
+      99.89023694773172
+    ],
+    "candidates_per_episode": 2602.2,
+    "planning_seconds_per_episode": 0.324657111892011,
+    "iterations_mean": 8.571146245059289,
+    "iterations_p10": 3.0,
+    "iterations_p90": 19.0,
+    "hardware": "TITAN RTX",
+    "psbc_budget": 300
+  },
+  {
+    "label": "INTACT / TwoRoom",
+    "method": "adaptive_high",
+    "n": 500,
+    "sr": 99.4,
+    "sr_ci95": [
+      98.25097478959466,
+      99.79574037280398
+    ],
+    "candidates_per_episode": 7171.2,
+    "planning_seconds_per_episode": 0.8945056429661344,
+    "iterations_mean": 23.481335952848724,
+    "iterations_p10": 4.0,
+    "iterations_p90": 30.0,
+    "hardware": "TITAN RTX",
+    "psbc_budget": 300
+  },
+  {
+    "label": "LeWM / Push-T",
+    "method": "full",
+    "n": 500,
+    "sr": 85.6,
+    "sr_ci95": [
+      82.25095437017245,
+      88.40619258896501
+    ],
+    "candidates_per_episode": 11124.0,
+    "planning_seconds_per_episode": 0.9930924236648716,
+    "iterations_mean": 30.0,
+    "iterations_p10": 30.0,
+    "iterations_p90": 30.0,
+    "hardware": "RTX A5000",
+    "psbc_budget": 4500
+  },
+  {
+    "label": "LeWM / Push-T",
+    "method": "psbc",
+    "n": 500,
+    "sr": 81.4,
+    "sr_ci95": [
+      77.75459059402154,
+      84.56660082499297
+    ],
+    "candidates_per_episode": 5724.0,
+    "planning_seconds_per_episode": 0.515489444184117,
+    "iterations_mean": 15.0,
+    "iterations_p10": 15.0,
+    "iterations_p90": 15.0,
+    "hardware": "RTX A5000",
+    "psbc_budget": 4500
+  },
+  {
+    "label": "LeWM / Push-T",
+    "method": "adaptive_low",
+    "n": 500,
+    "sr": 71.0,
+    "sr_ci95": [
+      66.87451968835136,
+      74.80525801226344
+    ],
+    "candidates_per_episode": 2835.0,
+    "planning_seconds_per_episode": 0.2638699953558389,
+    "iterations_mean": 6.41112618724559,
+    "iterations_p10": 3.0,
+    "iterations_p90": 12.0,
+    "hardware": "RTX A5000",
+    "psbc_budget": 4500
+  },
+  {
+    "label": "LeWM / Push-T",
+    "method": "adaptive_medium",
+    "n": 500,
+    "sr": 78.0,
+    "sr_ci95": [
+      74.16313019131545,
+      81.40990674283763
+    ],
+    "candidates_per_episode": 5030.4,
+    "planning_seconds_per_episode": 0.45624446399440055,
+    "iterations_mean": 12.645550527903469,
+    "iterations_p10": 3.0,
+    "iterations_p90": 21.0,
+    "hardware": "RTX A5000",
+    "psbc_budget": 4500
+  },
+  {
+    "label": "LeWM / Push-T",
+    "method": "adaptive_high",
+    "n": 500,
+    "sr": 84.0,
+    "sr_ci95": [
+      80.52918208363084,
+      86.95236276498359
+    ],
+    "candidates_per_episode": 11174.4,
+    "planning_seconds_per_episode": 1.0149091295537074,
+    "iterations_mean": 29.750798722044728,
+    "iterations_p10": 30.0,
+    "iterations_p90": 30.0,
+    "hardware": "RTX A5000",
+    "psbc_budget": 4500
+  },
+  {
+    "label": "Fast-LeWM / Push-T",
+    "method": "full",
+    "n": 500,
+    "sr": 89.4,
+    "sr_ci95": [
+      86.39490699892671,
+      91.80429497270298
+    ],
+    "candidates_per_episode": 18000.0,
+    "planning_seconds_per_episode": 1.1021200710979755,
+    "iterations_mean": 30.0,
+    "iterations_p10": 30.0,
+    "iterations_p90": 30.0,
+    "hardware": "RTX A5000",
+    "psbc_budget": 2400
+  },
+  {
+    "label": "Fast-LeWM / Push-T",
+    "method": "psbc",
+    "n": 500,
+    "sr": 85.6,
+    "sr_ci95": [
+      82.25095437017245,
+      88.40619258896501
+    ],
+    "candidates_per_episode": 4800.0,
+    "planning_seconds_per_episode": 0.2963982097720727,
+    "iterations_mean": 8.0,
+    "iterations_p10": 8.0,
+    "iterations_p90": 8.0,
+    "hardware": "RTX A5000",
+    "psbc_budget": 2400
+  },
+  {
+    "label": "Fast-LeWM / Push-T",
+    "method": "adaptive_low",
+    "n": 500,
+    "sr": 71.8,
+    "sr_ci95": [
+      67.70122207860065,
+      75.56635667727566
+    ],
+    "candidates_per_episode": 2341.2,
+    "planning_seconds_per_episode": 0.15326921999803744,
+    "iterations_mean": 3.902,
+    "iterations_p10": 3.0,
+    "iterations_p90": 7.0,
+    "hardware": "RTX A5000",
+    "psbc_budget": 2400
+  },
+  {
+    "label": "Fast-LeWM / Push-T",
+    "method": "adaptive_medium",
+    "n": 500,
+    "sr": 83.6,
+    "sr_ci95": [
+      80.10053635257086,
+      86.58710796841282
+    ],
+    "candidates_per_episode": 4520.4,
+    "planning_seconds_per_episode": 0.28721034275810237,
+    "iterations_mean": 7.534,
+    "iterations_p10": 3.0,
+    "iterations_p90": 14.0,
+    "hardware": "RTX A5000",
+    "psbc_budget": 2400
+  },
+  {
+    "label": "Fast-LeWM / Push-T",
+    "method": "adaptive_high",
+    "n": 500,
+    "sr": 90.8,
+    "sr_ci95": [
+      87.94612618638256,
+      93.0317276319548
+    ],
+    "candidates_per_episode": 15724.2,
+    "planning_seconds_per_episode": 1.003535976319574,
+    "iterations_mean": 26.207,
+    "iterations_p10": 12.900000000000006,
+    "iterations_p90": 30.0,
+    "hardware": "RTX A5000",
+    "psbc_budget": 2400
+  }
+]
