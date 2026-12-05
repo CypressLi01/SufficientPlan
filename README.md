@@ -2,9 +2,7 @@
 ## How Much Planning Is Enough?
 **Reducing Search and Computation in World-Model Planning**
 
-[Paper](https://arxiv.org/abs/2610.08350) · [Project page](https://cypressli01.github.io/SufficientPlan/) · [Measured results](results/adaptive_comparison.json)
-
-Changbai Li, Sirui Li, Yichen Yang, Tongfei Chen, Zichao Feng, Shuwei Shao, Huobin Tan.
+[Paper](https://arxiv.org/abs/2610.08350) · [Project page](https://cypressli01.github.io/SufficientPlan/)
 
 How much search is actually needed to complete a task? SufficientPlan studies redundant planning computation using paired closed-loop outcomes and reuse of invariant observation/goal encodings.
 
@@ -44,12 +42,6 @@ PYTHONPATH=experiments python -m unittest discover -s experiments -p test_adapti
 python experiments/analyze_rollouts.py --help
 python experiments/summarize_broad_adaptive.py --help
 ```
-
-## Evaluation assets
-`results/adaptive_comparison.json` contains measured aggregates from 500 matched episodes per method and model–task pair. The six pairs span INTACT, LeWM and Fast-LeWM, and Push-T, Cube, Reacher and TwoRoom. Adaptive is our custom elite-cost-stall baseline (three to thirty iterations), not a reproduction of a published adaptive planner. Timings are warmed, synchronized planner-only time with SCR disabled. Compare times within pairs because hardware differs. PSBC uses previously selected frozen configurations; these experiments do not rerun calibration. Two LeWM settings trade success for lower cost; see all configurations rather than assuming universal non-inferiority.
-
-## GitHub Pages
-Create a repository named `SufficientPlan`, upload this directory, and select **Settings → Pages → Source: GitHub Actions**. The included workflow publishes `docs/` on pushes to `main`; no build service or API keys are required. The project page discovers its repository link from its GitHub Pages URL.
 
 ## Citation
 ```bibtex
