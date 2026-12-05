@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "sufficientplan"
+version = "0.1.0"
+description = "Paired budget calibration and solve-local context reuse for world-model planning"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+[tool.setuptools.packages.find]
+include = ["sufficientplan*"]

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper."
+title: "How Much Planning Is Enough? Reducing Search and Computation in World-Model Planning"
+type: article
+authors:
+  - family-names: Li
+    given-names: Changbai
+  - family-names: Li
+    given-names: Sirui
+  - family-names: Yang
+    given-names: Yichen
+  - family-names: Chen
+    given-names: Tongfei
+  - family-names: Feng
+    given-names: Zichao
+  - family-names: Shao
+    given-names: Shuwei
+  - family-names: Tan
+    given-names: Huobin
+url: "https://arxiv.org/abs/2610.08350"
+year: 2026
+journal: CoRR
+volume: abs/2610.08350
